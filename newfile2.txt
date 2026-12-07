@@ -1,1 +1,1 @@
-Created newfile2.txt from gitbranch2
+Created newfile2.txt in gitbranch2
